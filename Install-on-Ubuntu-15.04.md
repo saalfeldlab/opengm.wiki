@@ -11,6 +11,7 @@ Start cmake gui
     cmake-gui .
 
 Leave build path and set
+
     BUILD_PYTHON_WRAPPER=true
     CMAKE_INSTALL_PREFIX=/home/saalfeld/packages/opengm
     HDF5_CORE_LIBRARY=/usr/lib/x86_64-linux-gnu/hdf5/serial/libhdf5.so
